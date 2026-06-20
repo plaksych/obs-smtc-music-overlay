@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VK Music OBS Overlay</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Comfortaa:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="overlay-container">
+        <!-- The Widget Card -->
+        <div id="music-card" class="widget-card inactive">
+            <!-- Background Glow derived from cover art -->
+            <div id="glow-bg" class="glow-bg"></div>
+            
+            <!-- Widget Main Content -->
+            <div class="card-content">
+                <!-- Cover Art Wrapper -->
+                <div class="cover-wrapper">
+                    <img id="cover-art" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MCIgaGVpZ2h0PSI4MCIgdmlld0JveD0iMCAwIDgwIDgwIj48cmVjdCB3aWR0aD0iODAiIGhlaWdodD0iODAiIGZpbGw9IiMxZTFlMjQiLz48cGF0aCBkPSJNMzAgMjV2MzBsMjUtMTV6IiBmaWxsPSIjNTU1Ii8+PC9zdmc+" alt="Cover Art">
+                    <div id="equalizer" class="equalizer-bars">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+                
+                <!-- Track Details -->
+                <div class="track-details">
+                    <div class="title-scroll-container">
+                        <div id="track-title" class="title-text">Waiting for music...</div>
+                    </div>
+                    <div class="artist-scroll-container">
+                        <div id="track-artist" class="artist-text">Start VK Music</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Progress Bar Tracker -->
+            <div class="progress-container">
+                <div class="time-stamp current-time" id="current-time">0:00</div>
+                <div class="progress-bar-wrapper">
+                    <div id="progress-bar-bg" class="progress-bar-bg">
+                        <div id="progress-bar-fill" class="progress-bar-fill"></div>
+                    </div>
+                </div>
+                <div class="time-stamp total-time" id="total-time">0:00</div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="client.js"></script>
+</body>
+</html>
